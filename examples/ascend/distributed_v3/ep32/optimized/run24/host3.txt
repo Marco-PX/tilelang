@@ -1,0 +1,88 @@
+DEEP rank=29 epoch=1 rows=380 exact
+DEEP rank=31 epoch=1 rows=336 exact
+DEEP rank=25 epoch=1 rows=358 exact
+DEEP rank=24 epoch=1 rows=410 exact
+DEEP rank=27 epoch=1 rows=365 exact
+DEEP rank=26 epoch=1 rows=408 exact
+DEEP rank=30 epoch=1 rows=405 exact
+DEEP rank=28 epoch=1 rows=389 exact
+DEEP rank=29 epoch=2 rows=395 exact
+DEEP rank=25 epoch=2 rows=424 exact
+DEEP rank=31 epoch=2 rows=344 exact
+DEEP rank=24 epoch=2 rows=351 exact
+DEEP rank=30 epoch=2 rows=376 exact
+DEEP rank=27 epoch=2 rows=369 exact
+DEEP rank=28 epoch=2 rows=363 exact
+DEEP rank=26 epoch=2 rows=380 exact
+DEEP rank=29 epoch=3 rows=412 exact
+DEEP rank=25 epoch=3 rows=358 exact
+DEEP rank=31 epoch=3 rows=377 exact
+DEEP rank=24 epoch=3 rows=396 exact
+DEEP rank=27 epoch=3 rows=365 exact
+DEEP rank=30 epoch=3 rows=363 exact
+DEEP rank=28 epoch=3 rows=388 exact
+DEEP rank=26 epoch=3 rows=361 exact
+DEEP rank=29 epoch=4 rows=0 exact
+DEEP rank=25 epoch=4 rows=0 exact
+DEEP rank=31 epoch=4 rows=0 exact
+DEEP rank=24 epoch=4 rows=768 exact
+DEEP rank=30 epoch=4 rows=768 exact
+DEEP rank=27 epoch=4 rows=0 exact
+DEEP rank=28 epoch=4 rows=768 exact
+DEEP rank=26 epoch=4 rows=768 exact
+DEEP rank=29 epoch=5 rows=396 exact
+DEEP rank=25 epoch=5 rows=350 exact
+DEEP rank=31 epoch=5 rows=372 exact
+DEEP rank=24 epoch=5 rows=372 exact
+DEEP rank=30 epoch=5 rows=407 exact
+DEEP rank=27 epoch=5 rows=421 exact
+DEEP rank=26 epoch=5 rows=378 exact
+DEEP rank=28 epoch=5 rows=398 exact
+MOE rank=24 epoch=1 rows=366 exact
+MOE rank=25 epoch=1 rows=344 exact
+MOE rank=27 epoch=1 rows=373 exact
+MOE rank=29 epoch=1 rows=395 exact
+MOE rank=31 epoch=1 rows=376 exact
+MOE rank=30 epoch=1 rows=398 exact
+MOE rank=28 epoch=1 rows=359 exact
+MOE rank=26 epoch=1 rows=362 exact
+MOE rank=25 epoch=2 rows=344 exact
+MOE rank=27 epoch=2 rows=373 exact
+MOE rank=31 epoch=2 rows=376 exact
+MOE rank=30 epoch=2 rows=398 exact
+MOE rank=29 epoch=2 rows=395 exact
+MOE rank=28 epoch=2 rows=359 exact
+MOE rank=26 epoch=2 rows=362 exact
+MOE rank=24 epoch=2 rows=366 exact
+MOE rank=27 epoch=3 rows=396 exact
+MOE rank=25 epoch=3 rows=385 exact
+MOE rank=30 epoch=3 rows=378 exact
+MOE rank=31 epoch=3 rows=383 exact
+MOE rank=24 epoch=3 rows=372 exact
+MOE rank=28 epoch=3 rows=400 exact
+MOE rank=26 epoch=3 rows=374 exact
+MOE rank=29 epoch=3 rows=395 exact
+MOE rank=24 epoch=4 rows=768 exact
+MOE rank=30 epoch=4 rows=768 exact
+MOE rank=25 epoch=4 rows=0 exact
+MOE rank=31 epoch=4 rows=0 exact
+MOE rank=27 epoch=4 rows=0 exact
+MOE rank=29 epoch=4 rows=0 exact
+MOE rank=28 epoch=4 rows=768 exact
+MOE rank=26 epoch=4 rows=768 exact
+MOE rank=25 epoch=5 rows=402 exact
+MOE rank=24 epoch=5 rows=361 exact
+MOE rank=27 epoch=5 rows=392 exact
+MOE rank=31 epoch=5 rows=414 exact
+MOE rank=26 epoch=5 rows=387 exact
+MOE rank=30 epoch=5 rows=410 exact
+MOE rank=29 epoch=5 rows=358 exact
+MOE rank=28 epoch=5 rows=384 exact
+PASS rank=25
+PASS rank=29
+PASS rank=27
+PASS rank=28
+PASS rank=26
+PASS rank=31
+PASS rank=24
+PASS rank=30

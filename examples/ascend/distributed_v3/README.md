@@ -13,6 +13,7 @@ For inference integration, start with the two-worker example. Each process submi
 | [MegaMoE EP2 decode](ep2_decode.py) | Caller-owned UB_MEM mapping | [DeepInfer comparison](#compare-with-deepinfer) with routing, quantization, GEMMs and combine |
 | [MegaMoE EP8 decode](ep8_megamoe.py) | One mixed UB_MEM kernel | [Compare against DeepGEMM-Ascend](#eight-rank-deepinfer-comparisons) using the native fixture |
 | [DeepEP EP8](ep8_deepep.py) | 32 UB_CTP lanes per peer | [Compare expanded dispatch and combine](#eight-rank-deepinfer-comparisons) against DeepEP-Ascend |
+| [EP32 archive](ep32/README.md) | Four hosts with eight NPUs each, mapped UB_MEM | DeepEP dispatch and combine, fused MegaMoE and recorded validation results |
 
 ## Bind an existing group and symmetric tensor
 
