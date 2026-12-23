@@ -68,5 +68,6 @@ def test_channel_surface():
         "atomic_add",
         "atomic_store",
         "wait_until",
+        "consume_token",
     }
     assert all(hasattr(T, op) for op in communication.__all__)
